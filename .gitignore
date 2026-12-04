@@ -1,0 +1,5 @@
+config/database.php
+config/mail.php
+config/google_oauth.php
+logs/*.log
+assets/uploads/
